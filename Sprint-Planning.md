@@ -1,4 +1,4 @@
-### This page explains the objectives of each sprint and the assignment of tasks to members as well as important priorities to be completed.
+### This page explains the objectives for each sprints and the assignment of tasks to members as well as important priorities to be completed.
 
 ***
 
