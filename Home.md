@@ -12,4 +12,46 @@
 
 ## Team members and roles
 
+### Scrum Master + Full-Stack Dev - NAME 
+
+* Sprint planning
+* GitHub Issues & Project Board
+* Meeting minutes
+* Team workflow
+* PR coordination
+* Backend/frontend implementation
+* Code reviews
+* Testing
+* General development tasks
+
+### Backend Dev - NAME AND NAME
+
+* User registration/login
+* User profiles
+* Resume storage
+* Job/application APIs
+* Database
+* Authentication/security
+
+### Frontend Dev - NAME
+
+* Login/register pages
+* Profile page
+* Resume interface
+* Job search/filtering
+* Application dashboard
+* Notifications UI
+
+### SQA + AI Dev - NAME
+
+* Unit and integration testing
+* Test planning and test cases
+* GitHub Actions / CI
+* Pull-request checks
+* Bug tracking and verification
+* Code quality checks
+* Implementation of the required Generative AI feature
+* AI output validation and testing
+* AI feature integration
+
 ## Quick navigation to all wiki pages
