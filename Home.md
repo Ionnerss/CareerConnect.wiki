@@ -55,3 +55,5 @@
 * AI feature integration
 
 ## Quick navigation to all wiki pages
+
+[Sprint Planning](https://github.com/Ionnerss/CareerConnect/wiki/Sprint-Planning)
