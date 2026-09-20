@@ -12,7 +12,7 @@
 
 ## Team members and roles
 
-### Scrum Master + Full-Stack Dev - NAME 
+### Scrum Master + Full-Stack Dev - Matthew  
 
 * Sprint planning
 * GitHub Issues & Project Board
