@@ -33,7 +33,7 @@
 * Database
 * Authentication/security
 
-### Frontend Dev - NAME
+### Frontend Dev - Ray
 
 * Login/register pages
 * Profile page
