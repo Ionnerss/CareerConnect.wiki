@@ -24,7 +24,7 @@
 * Testing
 * General development tasks
 
-### Backend Dev - NAME AND NAME
+### Backend Dev - Catalin AND NAME
 
 * User registration/login
 * User profiles
