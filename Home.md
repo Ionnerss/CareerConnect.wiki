@@ -24,7 +24,7 @@
 * Testing
 * General development tasks
 
-### Backend Dev - Catalin AND NAME
+### Backend Dev - Catalin AND Yousef
 
 * User registration/login
 * User profiles
@@ -33,7 +33,7 @@
 * Database
 * Authentication/security
 
-### Frontend Dev - Ray
+### Frontend Dev - Ray and Daksikan
 
 * Login/register pages
 * Profile page
@@ -42,7 +42,7 @@
 * Application dashboard
 * Notifications UI
 
-### SQA + AI Dev - NAME
+### SQA + AI Dev - Daksikan and Yousef
 
 * Unit and integration testing
 * Test planning and test cases
