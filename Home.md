@@ -2,7 +2,11 @@
 
 ## Project overview
 
+CareerConnect is a web application designed to connect job seekers with recruiters. It allows users to manage professional profiles and resumes, explore job opportunities, submit applications, and track their application status. Recruiters can post jobs, review candidates, and use AI-assisted candidate comparison to evaluate qualifications against job requirements.
+
 ## Problem statement
+
+Job seekers often struggle to find suitable opportunities, organize their applications, and identify jobs that match their skills and experience. Recruiters also face challenges reviewing and comparing candidates efficiently. CareerConnect aims to simplify the recruitment process by centralizing job searching, application management, and candidate evaluation in one platform, with AI-assisted features to support better candidate-job matching.
 
 ## Proposed Features
 
