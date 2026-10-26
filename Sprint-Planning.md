@@ -78,7 +78,7 @@ Supported feature integration and application improvements.
 
 Coordinated sprint planning, task tracking, and team progress.
 
-Contributed to profile, resume, and job application functionality.
+Contributed to profile, resume, and job application functionality. Frontend and Backend
 
 Worked on Supabase integration, database policies, validation, and migration-related tasks.
 
@@ -86,13 +86,13 @@ Maintained meeting minutes, AI usage logs, and project documentation.
 
 ### Daksikan:
 
-Contributed to assigned backend and database development.
+Contributed to assigned frontend.
 
 Supported data management and feature integration.
 
 ### Ray:
 
-Contributed to assigned frontend development.
+Contributed to assigned frontend and backend development.
 
 Supported application interface improvements and feature integration.
 
