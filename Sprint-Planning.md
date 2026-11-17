@@ -180,19 +180,129 @@ Coordinated development tasks and tracked feature progress through GitHub Issues
 
 ***
 
-# Sprint 3
+# Sprint 3 — Dashboard, Notifications, and AI Features
 
 ## Objectives
+
+Develop a recruiter dashboard where recruiters can manage their job postings and review applications.
+
+Implement an application analytics dashboard for job seekers to track their applications and view their application history.
+
+Add an in-app notification system for application updates, interview invitations, deadlines, and recruiter actions.
+
+Start working on AI-powered features, including resume feedback and job recommendations.
+
+Improve the overall dashboard and connect the new features with the existing application.
 
 ## Assignment Status
 
 ### Catalin:
+Worked on multi-factor authentication (MFA) and improvements to account security.
+
+Contributed to backend development and Supabase database management.
+
+Worked on AI job recommendation functionality and database integration.
+
+Contributed to recruiter job posting management and application analytics.
+
 ### Matthew:
+Worked on the backend for notifications and reminders using Supabase.
+
+Created notification database tables and implemented the required access policies.
+
+Worked on notification data management and real-time updates.
+
+Contributed to interview scheduling and management functionality.
+
+Worked on application status and overview functionality.
+
+Helped coordinate sprint tasks and keep track of the team's progress.
+
 ### Daksikan:
+Developed the notification interface for job seekers.
+
+Worked on the dashboard welcome page and navigation.
+
+Connected job applications and profile management to the dashboard.
+
+Developed the interview management interface for job seekers.
+
 ### Ray:
-### Yousef: 
+Developed the notification interface for recruiters.
+
+Worked on the application analytics and history dashboard.
+
+Developed the interview management interface for recruiters.
+
+Contributed to frontend development and feature integration.
+
+### Yousef:
+
+Worked on AI-powered job recommendations and matching functionality.
+
+Helped with feature integration and testing.
 
 ## Priorities
+
+**Recruiter Dashboard and Posting Management**
+
+Developed the recruiter dashboard interface and functionality for managing and editing job postings.
+
+Implemented backend data management for job posting updates.
+
+Improved access to job posting and application information.
+
+**Application Analytics and History Dashboard**
+
+Developed the application analytics and history interface.
+
+Added backend functionality to retrieve and manage application data.
+
+Implemented an overview of applications and their statuses.
+
+**Notifications and Reminders**
+
+Developed notification interfaces for job seekers and recruiters.
+
+Created notification database tables and backend functionality.
+
+Added access policies and notification data management.
+
+Implemented real-time notification updates and actions for both user types.
+
+**Interview Management**
+
+Developed interview management interfaces for job seekers and recruiters.
+
+Implemented interview scheduling and database functionality.
+
+Added backend logic for managing interviews.
+
+**AI Features**
+
+Started developing AI-powered job recommendations based on user profiles and job information.
+
+Implemented job matching inputs and recommendation database tables.
+
+Worked on retrieving and filtering relevant job postings.
+
+Developed AI ranking and job recommendation functionality.
+
+Planned further AI improvements and resume feedback for Sprint 4.
+
+**Authentication and Security**
+
+Reviewed existing authentication functionality and implemented authenticator enrollment and security settings.
+
+Added the second-factor sign-in challenge and improved security for protected server operations.
+
+**Testing and Documentation**
+
+Performed acceptance testing for notifications, interviews, recruiter dashboards, application analytics, and AI recommendations.
+
+Tracked completed tasks through GitHub Issues and the Project Board.
+
+Maintained sprint planning, meeting minutes, and AI usage documentation.
 
 ***
 
