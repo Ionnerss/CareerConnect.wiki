@@ -1,7 +1,5 @@
 # System Architecture
 
-> This page describes the `main` branch as checked on December 1, 2026. Background-refresh changes not yet merged into that branch are excluded.
-
 CareerConnect is a web application for job seekers and recruiters. Job seekers can manage their profiles and resumes, search for jobs, submit applications, and track their progress. Recruiters can manage postings, review applicants, compare candidates, and schedule interviews.
 
 The system combines a Next.js application with Supabase services and external AI providers. Next.js handles the interface and server-side application logic. Supabase provides authentication, a PostgreSQL database, file storage, and real-time updates. External AI services support candidate comparison and job recommendations.
