@@ -2,8 +2,6 @@
 
 This page explains how to install CareerConnect, configure its services, run the application, and verify the setup.
 
-> **Diagram placeholder:** Insert a setup diagram showing the local application connected to Supabase and the optional AI providers.
-
 ## 1. Prerequisites
 
 | Requirement | Purpose |
