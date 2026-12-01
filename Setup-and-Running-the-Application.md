@@ -2,8 +2,6 @@
 
 This page explains how to install CareerConnect, configure its services, run the application, and verify the setup.
 
-These instructions apply to the **`dev` branch**, checked on **December 1, 2026**. The application runs locally using Next.js and connects to either the team’s hosted Supabase project or a local Supabase instance.
-
 > **Diagram placeholder:** Insert a setup diagram showing the local application connected to Supabase and the optional AI providers.
 
 ## 1. Prerequisites
