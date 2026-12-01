@@ -202,7 +202,6 @@ The following decisions explain how responsibilities are divided and the benefit
 | `web/src/lib/validations/` | Validation schemas. |
 | `web/src/proxy.ts` | Entry point for request-level session handling. |
 | `web/src/**/*.test.ts` and `*.test.tsx` | Tests stored alongside application code. |
-| `web/public/` | Static assets. |
 | `web/scripts/` | Supporting development and reporting scripts. |
 | `supabase/migrations/` | Versioned database schema, permissions, policies, functions, and triggers. |
 | `supabase/tests/database/` | Database tests. |
