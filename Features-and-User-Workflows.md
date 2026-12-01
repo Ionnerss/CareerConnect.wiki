@@ -2,8 +2,6 @@
 
 CareerConnect helps job seekers manage their profiles, find opportunities, submit applications, and follow their progress. Recruiters can manage postings, review applicants, compare candidates, and arrange interviews.
 
-> **Scope:** Reviewed on December 1, 2026 against the `dev` branch at [`32bde15`](https://github.com/Ionnerss/CareerConnect/tree/32bde15057312051c69432e08378297b23ee3c5c). “Implemented” describes functionality present in this source snapshot; it does not certify a live deployment or a completed acceptance test. Routes below are paths within the running application.
-
 ## Feature status
 
 - **Implemented:** The workflow is present in the reviewed source.
