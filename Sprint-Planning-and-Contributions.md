@@ -283,21 +283,187 @@ _Not yet documented._
 | Ray | Not yet documented. |
 | Yousef | Not yet documented. |
 
-### Priorities
+## Project Tracking and Supporting Evidence
 
-_Not yet documented._
+### Sprint Milestones
+
+Each milestone groups the stories, tasks, and acceptance tests assigned to that sprint.
+
+| Sprint | Main Focus | Milestone |
+| --- | --- | --- |
+| Sprint 1 | Project setup, authentication, and resume upload | [Sprint 1](https://github.com/Ionnerss/CareerConnect/milestone/1) |
+| Sprint 2 | Profiles, resumes, job searching, applications, and recruiter functionality | [Sprint 2](https://github.com/Ionnerss/CareerConnect/milestone/2) |
+| Sprint 3 | Dashboards, notifications, interviews, MFA, and AI recommendations | [Sprint 3](https://github.com/Ionnerss/CareerConnect/milestone/3) |
+| Sprint 4 | Unit testing, coverage, static analysis, final verification, and documentation | [Sprint 4](https://github.com/Ionnerss/CareerConnect/milestone/4) |
+
+The project board is accessible through the repository's [Projects tab](https://github.com/Ionnerss/CareerConnect/projects).
+
+### Task and Review Workflow
+
+1. A user story describes the feature and links to its implementation tasks.
+2. Tasks are assigned to team members and grouped under sprint milestones.
+3. Team members implement changes on separate branches and open pull requests into `dev`.
+4. The team reviews and tests changes before merging.
+5. Completed tasks are closed and their checkboxes are updated in the parent story.
+6. Release-ready changes are merged from `dev` into `main`.
+
+The repository's automation uses these board statuses:
+
+| Status | Purpose |
+| --- | --- |
+| In Review | A non-draft pull request has been opened or marked ready for review. |
+| Done | Completed work; the acceptance-test automation checks this status alongside a closed user story. |
+| Closed | A pull request was closed without being merged. |
+| COMPLETED ATs | Linked acceptance-test items moved by the automation after their parent story is closed and marked Done. |
+
+Moving an acceptance-test card does not execute the test. Results and supporting evidence must still be recorded.
+
+Sources: [Git workflow](https://github.com/Ionnerss/CareerConnect/blob/main/README.md), [PR review automation](https://github.com/Ionnerss/CareerConnect/blob/main/.github/workflows/pr-in-review.yml), [closed PR automation](https://github.com/Ionnerss/CareerConnect/blob/main/.github/workflows/pr-closed.yaml), and [acceptance-test synchronization](https://github.com/Ionnerss/CareerConnect/blob/main/.github/workflows/sync-acceptance-tests.yml).
+
+> Documentation in progress: the complete live board column list and direct board URL still need to be confirmed. The statuses above are verified from the repository's workflow files.
+
+### Labels Used
+
+| Label | Meaning |
+| --- | --- |
+| `user-story` | A user-facing feature or requirement. |
+| `Task` | An implementation, testing, or technical task. |
+| `Frontend` | Interface and client-side work. |
+| `Backend` | Server logic, data handling, and integrations. |
+| `MIGRATION` | Database schema or migration changes. |
+| `Acceptance Test` | Checks used to verify a user story or workflow. |
+| `Testing & Validation` | Unit testing, coverage, static analysis, and quality checks. |
+| `documentation` | Documentation, meeting minutes, and AI logs. |
+| `bug` / `bug-fix` | Defects and their fixes. |
+| `enhancement` | Improvements to existing functionality or tooling. |
+| `Sprint CarryOver` | Work carried beyond its earlier sprint scope. |
+| `Optional` / `Future Enhancement` | Work outside the core scope or intended for later consideration. |
+| `AI-GENERATED` | Identifies AI-generated user stories. |
+| `AI Bonus Feature` | Additional AI functionality. |
+
+Labels describe the type of work. Completion should be checked against the issue, linked pull requests, and test evidence.
 
 ---
 
-## Documentation Still to Add
+## Example: User Story, Tasks, and Acceptance Criteria
 
-- Sprint milestone and project-board links.
-- Supporting issue and pull-request links for individual contributions.
-- Incomplete work, carryovers, and reasons for each sprint.
-- Important decisions and challenges.
-- Direct meeting-minute and AI-log links.
-- Board columns and how tasks move through them.
-- One user story with linked tasks and acceptance criteria.
-- Labels used and their meanings.
-- A contribution summary covering all four sprints.
-- Links to Contributors, Pulse, and each member's filtered issues and pull requests.
+### User Story #21 — Recruiter Dashboard and Posting Management
+
+[Story #253](https://github.com/Ionnerss/CareerConnect/issues/253) describes a recruiter managing job postings, reviewing applicants, and updating candidate statuses.
+
+| Work | Owner | Evidence |
+| --- | --- | --- |
+| Recruiter dashboard and posting-editing interface | Daksikan | [Task #266](https://github.com/Ionnerss/CareerConnect/issues/266), [PR #273](https://github.com/Ionnerss/CareerConnect/pull/273) |
+| Posting updates, counts, access controls, and applicant filtering | Catalin | [Task #267](https://github.com/Ionnerss/CareerConnect/issues/267), [PR #279](https://github.com/Ionnerss/CareerConnect/pull/279) |
+| Acceptance testing | Catalin and Daksikan | [Acceptance test #268](https://github.com/Ionnerss/CareerConnect/issues/268) |
+
+The acceptance criteria cover:
+
+- Saving posting changes and retaining them after reload.
+- Correct total, open, and closed posting counts.
+- Applicant status and date filtering.
+- Access to the appropriate applicant documents.
+- Preventing another recruiter or job seeker from editing the posting.
+- Enforcing MFA requirements where applicable.
+- Preventing applications to closed postings.
+- Automated tests and a manual journey against saved data.
+
+The story, implementation tasks, and acceptance-test issue are closed.
+
+---
+
+## Team Contribution Summary
+
+The links below provide representative evidence for each member's work. Full issue and PR histories are linked afterward.
+
+| Member | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
+| --- | --- | --- | --- | --- |
+| Catalin | Authentication, session handling, and resume-upload integration: [#40](https://github.com/Ionnerss/CareerConnect/pull/40), [#48](https://github.com/Ionnerss/CareerConnect/pull/48), [#57](https://github.com/Ionnerss/CareerConnect/pull/57) | Profile management and job filtering: [#20](https://github.com/Ionnerss/CareerConnect/issues/20), [#22](https://github.com/Ionnerss/CareerConnect/issues/22) | MFA, recruiter posting updates, analytics, and recommendation storage: [#239](https://github.com/Ionnerss/CareerConnect/pull/239), [#279](https://github.com/Ionnerss/CareerConnect/pull/279), [#284](https://github.com/Ionnerss/CareerConnect/pull/284), [#305](https://github.com/Ionnerss/CareerConnect/pull/305) | CI/static analysis, analytics tests, coverage reporting, and background recommendation refresh: [#349](https://github.com/Ionnerss/CareerConnect/pull/349), [#356](https://github.com/Ionnerss/CareerConnect/pull/356), [#360](https://github.com/Ionnerss/CareerConnect/pull/360), [#383](https://github.com/Ionnerss/CareerConnect/pull/383) |
+| Matthew | Project coordination and resume-upload interface: [meeting record](https://github.com/Ionnerss/CareerConnect/blob/main/Meeting%20Minutes/SPRINT%201/Meeting_1_24.9.26.md), [#46](https://github.com/Ionnerss/CareerConnect/pull/46) | Database migrations, applications, status tracking, and resume interface: [#137](https://github.com/Ionnerss/CareerConnect/pull/137), [#156](https://github.com/Ionnerss/CareerConnect/pull/156), [#177](https://github.com/Ionnerss/CareerConnect/pull/177) | Notification/interview tables, interview backend, and real-time notifications: [#277](https://github.com/Ionnerss/CareerConnect/pull/277), [#290](https://github.com/Ionnerss/CareerConnect/pull/290), [#306](https://github.com/Ionnerss/CareerConnect/pull/306) | Resume and notification tests, coverage work, and SonarCloud fixes: [#346](https://github.com/Ionnerss/CareerConnect/pull/346), [#361](https://github.com/Ionnerss/CareerConnect/pull/361), [#362](https://github.com/Ionnerss/CareerConnect/pull/362) |
+| Daksikan | Authentication interface tasks: [#16](https://github.com/Ionnerss/CareerConnect/issues/16), [#18](https://github.com/Ionnerss/CareerConnect/issues/18) | Job-filtering interface and application workflow: [#150](https://github.com/Ionnerss/CareerConnect/pull/150), [#23](https://github.com/Ionnerss/CareerConnect/issues/23) | Recruiter dashboard, seeker notifications, and seeker interview interface: [#273](https://github.com/Ionnerss/CareerConnect/pull/273), [#280](https://github.com/Ionnerss/CareerConnect/pull/280), [#283](https://github.com/Ionnerss/CareerConnect/pull/283) | Job-search and application-tracking unit tests: [#382](https://github.com/Ionnerss/CareerConnect/pull/382), [#384](https://github.com/Ionnerss/CareerConnect/pull/384) |
+| Ray | Signup, login, and homepage interfaces: [#42](https://github.com/Ionnerss/CareerConnect/pull/42), [#44](https://github.com/Ionnerss/CareerConnect/pull/44), [#45](https://github.com/Ionnerss/CareerConnect/pull/45) | Profile page and education interface: [#151](https://github.com/Ionnerss/CareerConnect/pull/151), [#185](https://github.com/Ionnerss/CareerConnect/pull/185) | Application analytics, recruiter notifications, and recruiter interviews: [#270](https://github.com/Ionnerss/CareerConnect/pull/270), [#287](https://github.com/Ionnerss/CareerConnect/pull/287), [#286](https://github.com/Ionnerss/CareerConnect/pull/286) | Authentication/profile and recruiter-dashboard tests: [#355](https://github.com/Ionnerss/CareerConnect/pull/355), [#357](https://github.com/Ionnerss/CareerConnect/pull/357). Additional fixes and tests are under review: [#385](https://github.com/Ionnerss/CareerConnect/pull/385), [#386](https://github.com/Ionnerss/CareerConnect/pull/386). |
+| Yousef | Supabase profiles, resume storage, access policies, and dashboard/session work: [#29](https://github.com/Ionnerss/CareerConnect/pull/29), [#33](https://github.com/Ionnerss/CareerConnect/pull/33), [#38](https://github.com/Ionnerss/CareerConnect/pull/38), [#49](https://github.com/Ionnerss/CareerConnect/pull/49) | Job searching, recruiter applicant access, and AI candidate comparison: [#142](https://github.com/Ionnerss/CareerConnect/pull/142), [#146](https://github.com/Ionnerss/CareerConnect/pull/146), [#182](https://github.com/Ionnerss/CareerConnect/pull/182) | Recommendation inputs, AI ranking, API, and recommendations page: [#278](https://github.com/Ionnerss/CareerConnect/pull/278), [#285](https://github.com/Ionnerss/CareerConnect/pull/285), [#291](https://github.com/Ionnerss/CareerConnect/pull/291), [#292](https://github.com/Ionnerss/CareerConnect/pull/292) | AI feature tests, failure-handling validation, and static-analysis fixes: [#352](https://github.com/Ionnerss/CareerConnect/pull/352), [#353](https://github.com/Ionnerss/CareerConnect/pull/353), [#354](https://github.com/Ionnerss/CareerConnect/pull/354) |
+
+### Individual Activity
+
+| Member | Assigned Issues | Authored Pull Requests |
+| --- | --- | --- |
+| Catalin | [Issues](https://github.com/Ionnerss/CareerConnect/issues?q=is%3Aissue%20assignee%3AIonnerss) | [PRs](https://github.com/Ionnerss/CareerConnect/pulls?q=is%3Apr%20author%3AIonnerss) |
+| Matthew | [Issues](https://github.com/Ionnerss/CareerConnect/issues?q=is%3Aissue%20assignee%3AErrattech) | [PRs](https://github.com/Ionnerss/CareerConnect/pulls?q=is%3Apr%20author%3AErrattech) |
+| Daksikan | [Issues](https://github.com/Ionnerss/CareerConnect/issues?q=is%3Aissue%20assignee%3ADaksikan-eng) | [PRs](https://github.com/Ionnerss/CareerConnect/pulls?q=is%3Apr%20author%3ADaksikan-eng) |
+| Ray | [Issues](https://github.com/Ionnerss/CareerConnect/issues?q=is%3Aissue%20assignee%3ARayntuk) | [PRs](https://github.com/Ionnerss/CareerConnect/pulls?q=is%3Apr%20author%3ARayntuk) |
+| Yousef | [Issues](https://github.com/Ionnerss/CareerConnect/issues?q=is%3Aissue%20assignee%3AYousefAkay) | [PRs](https://github.com/Ionnerss/CareerConnect/pulls?q=is%3Apr%20author%3AYousefAkay) |
+
+Repository activity: [Contributors](https://github.com/Ionnerss/CareerConnect/graphs/contributors) · [Pulse](https://github.com/Ionnerss/CareerConnect/pulse)
+
+---
+
+## Decisions, Challenges, and Carryovers
+
+### Sprint 1
+
+- Selected Next.js, TypeScript, and Supabase.
+- Agreed to use feature branches and reviewed pull requests.
+- Assigned initial authentication, database, and resume-upload responsibilities.
+- Job creation and candidate management continued into Sprint 2; both stories carry the `Sprint CarryOver` label and are now closed: [#51](https://github.com/Ionnerss/CareerConnect/issues/51), [#52](https://github.com/Ionnerss/CareerConnect/issues/52).
+
+[Meeting record](https://github.com/Ionnerss/CareerConnect/blob/main/Meeting%20Minutes/SPRINT%201/Meeting_1_24.9.26.md)
+
+### Sprint 2
+
+- Prioritized working features before additional UI polish.
+- Coordinated database migrations to avoid conflicting changes.
+- Resolved a conflict between the redesigned search interface and server-side pagination.
+- Agreed to reset searches to page 1 when filters change and preserve active filters during navigation.
+- Dashboard work continued into Sprint 3; [story #97](https://github.com/Ionnerss/CareerConnect/issues/97) has the `Sprint CarryOver` label and remains open.
+
+[October 16 meeting](https://github.com/Ionnerss/CareerConnect/blob/main/Meeting%20Minutes/SPRINT%202/Meeting_2_16.10.26.md) · [October 20 meeting](https://github.com/Ionnerss/CareerConnect/blob/main/Meeting%20Minutes/SPRINT%202/Meeting_4_20.10.26.md)
+
+### Sprint 3
+
+- Agreed to run acceptance tests on `dev` and attach evidence before closing issues.
+- Closed duplicate test postings instead of deleting them to preserve existing applications.
+- Confirmed that the existing interview implementation already covered task #262.
+- Recommendation background refresh continued into Sprint 4. [PR #383](https://github.com/Ionnerss/CareerConnect/pull/383) is now merged, but hosted rollout verification remains outstanding.
+- The AI cover-letter agent was discussed as future work, then later closed as not planned, as documented in [PR #381](https://github.com/Ionnerss/CareerConnect/pull/381).
+
+[November 13 meeting](https://github.com/Ionnerss/CareerConnect/blob/main/Meeting%20Minutes/SPRINT%203/Meeting_9_13.11.26.md)
+
+> Documentation note: the carryover labels identify continued work, but the records do not consistently state the original reason for every carryover. Those reasons still need team confirmation.
+
+### Sprint 4 — Final Verification in Progress
+
+- Background refresh is implemented, but deployment, credentials, provider enablement, and an unattended hosted refresh still need verification.
+- Final acceptance-test issues remain open under the Sprint 4 milestone.
+- Static-analysis fixes, coverage review, findings documentation, and GitHub cleanup remain open in [#340](https://github.com/Ionnerss/CareerConnect/issues/340), [#341](https://github.com/Ionnerss/CareerConnect/issues/341), [#342](https://github.com/Ionnerss/CareerConnect/issues/342), and [#343](https://github.com/Ionnerss/CareerConnect/issues/343).
+- Some issue statuses need reconciliation: job-search tests, application-tracking tests, and notification tests have merged PRs while their associated tasks remain open.
+- Optional messaging work remains open and unassigned; it is not recorded as a completed feature.
+
+> Sprint 4 is still being finalized. An open issue may represent remaining verification or outdated tracking; check its linked PRs before treating the implementation as missing.
+
+---
+
+## Meeting Minutes and AI Usage Logs
+
+### Meeting Minutes
+
+| Sprint | Records |
+| --- | --- |
+| Sprint 1 | [September 24 meeting](https://github.com/Ionnerss/CareerConnect/blob/main/Meeting%20Minutes/SPRINT%201/Meeting_1_24.9.26.md) |
+| Sprint 2 | [October 16, 18, and 20 meetings](https://github.com/Ionnerss/CareerConnect/tree/main/Meeting%20Minutes/SPRINT%202) |
+| Sprint 3 | [November 7, 9, 10, 12, and 13 meetings](https://github.com/Ionnerss/CareerConnect/tree/main/Meeting%20Minutes/SPRINT%203) |
+| Sprint 4 | Meeting-minute submissions are under review: [November 23 — PR #389](https://github.com/Ionnerss/CareerConnect/pull/389), [December 1 — PR #388](https://github.com/Ionnerss/CareerConnect/pull/388). |
+
+### Individual AI Logs
+
+Each member's folder contains their available sprint logs. Links use `dev` to include the latest integrated documentation.
+
+| Member | AI Usage Logs |
+| --- | --- |
+| Catalin | [Catalin's logs](https://github.com/Ionnerss/CareerConnect/tree/dev/AI_Log/Catalin_Besleaga) |
+| Matthew | [Matthew's logs](https://github.com/Ionnerss/CareerConnect/tree/dev/AI_Log/Matthew_Lazarov) |
+| Daksikan | [Daksikan's logs](https://github.com/Ionnerss/CareerConnect/tree/dev/AI_Log/Daksikan_Navanithan) |
+| Ray | [Ray's logs](https://github.com/Ionnerss/CareerConnect/tree/dev/AI_Log/Ray_Ntukanyagwe) |
+| Yousef | [Yousef's logs](https://github.com/Ionnerss/CareerConnect/tree/dev/AI_Log/Yousef_Yousef) |
+
+> Sprint 4 documentation is in progress. Catalin's text log and Yousef's PDF are present on `dev`; Ray's log is under review in [PR #387](https://github.com/Ionnerss/CareerConnect/pull/387). Matthew's and Daksikan's Sprint 4 logs were not present in the reviewed `dev` tree.
