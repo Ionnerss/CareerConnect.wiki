@@ -315,7 +315,7 @@ The repository's automation uses these board statuses:
 | Done | Completed work; the acceptance-test automation checks this status alongside a closed user story. |
 | Closed | A pull request was closed without being merged. |
 | COMPLETED ATs | Linked acceptance-test items moved by the automation after their parent story is closed and marked Done. |
-| CCOMPLETED PRs | List of all completed PRs throughout every sprint. |
+| COMPLETED PRs | List of all completed PRs throughout every sprint. |
 
 Moving an acceptance-test card does not execute the test. Results and supporting evidence must still be recorded.
 
