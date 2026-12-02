@@ -1,63 +1,66 @@
-# Welcome to the CareerConnect wiki!
+# CareerConnect
 
-## Project overview
+## Project Overview
 
-CareerConnect is a web application designed to connect job seekers with recruiters. It allows users to manage professional profiles and resumes, explore job opportunities, submit applications, and track their application status. Recruiters can post jobs, review candidates, and use AI-assisted candidate comparison to evaluate qualifications against job requirements.
+CareerConnect is a web application that connects job seekers with recruiters. It brings professional profiles, resumes, job searching, applications, and candidate evaluation together in one platform.
 
-## Problem statement
+Job seekers often struggle to find opportunities that match their skills and keep track of their applications. Recruiters need a practical way to manage postings and review candidates. CareerConnect simplifies these tasks and uses AI-assisted features to support candidate evaluation and job matching.
 
-Job seekers often struggle to find suitable opportunities, organize their applications, and identify jobs that match their skills and experience. Recruiters also face challenges reviewing and comparing candidates efficiently. CareerConnect aims to simplify the recruitment process by centralizing job searching, application management, and candidate evaluation in one platform, with AI-assisted features to support better candidate-job matching.
+## Target Users
 
-## Proposed Features
+- **Job seekers:** People looking for opportunities, managing their resumes, and tracking applications.
+- **Recruiters:** Employers managing job postings, reviewing applications, and comparing candidates.
 
-* Skill Gap Map:
+## Main Capabilities
 
-  Idea:  The user can save many job postings which they are interested in and the system analyzes and notes down the skills missing from the user's profile/resume and all job postings. The idea is to give an idea to the user which skills they lack on. It can be quantified as well. For example, 5 jobs require java, 3 jobs require C++, 2 jobs require SQL, but the user only knows c++, so the systems will suggest with classification which is the most important to the least important. Java being the user's lacking skill more in demand and SQL being in second place.
+- **Profiles and resumes:** Create professional profiles and manage resumes.
+- **Job search:** Browse opportunities and filter job postings.
+- **Applications:** Submit applications and track their status.
+- **Recruiter tools:** Create job postings and review candidates.
+- **AI-assisted candidate comparison:** Compare candidate qualifications against job requirements.
 
-## Team members and roles
+## Team Members and Primary Roles
 
-### Scrum Master + Full-Stack Dev - Matthew  
+| Member | Primary Roles | Main Responsibilities |
+| --- | --- | --- |
+| Matthew | Scrum Master and Full-Stack Developer | Sprint planning, project tracking, meeting minutes, PR coordination, frontend/backend development, reviews, and testing. |
+| Catalin | Backend Developer | Authentication, profiles, resume storage, job/application APIs, and database development. |
+| Yousef | Backend, SQA, and AI Developer | Backend development, security, AI integration, automated testing, CI, and quality checks. |
+| Ray | Frontend Developer | Login and registration pages, profiles, resume interface, job search, dashboards, and notifications UI. |
+| Daksikan | Frontend, SQA, and AI Developer | Frontend development, AI integration, test planning, automated testing, and quality checks. |
 
-* Sprint planning
-* GitHub Issues & Project Board
-* Meeting minutes
-* Team workflow
-* PR coordination
-* Backend/frontend implementation
-* Code reviews
-* Testing
-* General development tasks
+These roles describe the team's main responsibilities. Specific work completed during each sprint is recorded in [Sprint Planning and Contributions](Sprint-Planning-and-Contributions).
 
-### Backend Dev - Catalin AND Yousef
+## Project Status
 
-* User registration/login
-* User profiles
-* Resume storage
-* Job/application APIs
-* Database
-* Authentication/security
+CareerConnect is under active development. The core job-seeker and recruiter workflows are described above, while implementation work and remaining tasks are tracked through GitHub issues, pull requests, and sprint milestones.
 
-### Frontend Dev - Ray and Daksikan
+The wiki is being expanded with architecture, setup, development, testing, and contribution documentation.
 
-* Login/register pages
-* Profile page
-* Resume interface
-* Job search/filtering
-* Application dashboard
-* Notifications UI
+**Proposed feature — Skill Gap Map:** Analyze saved job postings against a user's profile or resume to identify missing skills and rank them by how frequently employers request them. This remains listed as a proposal until its implementation is confirmed.
 
-### SQA + AI Dev - Daksikan and Yousef
+## Wiki Navigation
 
-* Unit and integration testing
-* Test planning and test cases
-* GitHub Actions / CI
-* Pull-request checks
-* Bug tracking and verification
-* Code quality checks
-* Implementation of the required Generative AI feature
-* AI output validation and testing
-* AI feature integration
+| Page | Contents |
+| --- | --- |
+| [Home](Home) | Project overview, target users, capabilities, and team roles. |
+| [System Architecture](System-Architecture) | Technology stack, system components, database, and design decisions. |
+| [Setup and Running the Application](Setup-and-Running-the-Application) | Installation, configuration, and startup instructions. |
+| [Sprint Planning and Contributions](Sprint-Planning-and-Contributions) | Sprint objectives, progress, and individual contributions. |
+| [Sprint Planning](Sprint-Planning) | Existing sprint planning records. |
+| [Development Workflow and Code Review](Development-Workflow-and-Code-Review) | Branching, pull requests, reviews, and collaboration practices. |
+| [Testing, CI, and Quality Assurance](Testing,-CI,-and-Quality-Assurance) | Testing approach, automated checks, and code quality. |
 
-## Quick navigation to all wiki pages
+**Planned additions:**
 
-[Sprint Planning](https://github.com/Ionnerss/CareerConnect/wiki/Sprint-Planning)
+- Features and User Workflows
+- AI Features and Validation
+
+## Quick Links
+
+- [GitHub Repository](https://github.com/Ionnerss/CareerConnect)
+- [Project Boards](https://github.com/Ionnerss/CareerConnect/projects)
+- [Sprint Milestones](https://github.com/Ionnerss/CareerConnect/milestones)
+- [Open Issues](https://github.com/Ionnerss/CareerConnect/issues)
+- [Pull Requests](https://github.com/Ionnerss/CareerConnect/pulls)
+- [README and Setup Instructions](https://github.com/Ionnerss/CareerConnect/blob/main/README.md)
