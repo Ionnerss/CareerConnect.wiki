@@ -66,8 +66,7 @@ This page summarizes the objectives, completed work, team responsibilities, and 
 | Matthew | Coordinated project planning, task tracking, and team progress. Contributed to project development and GitHub issue management. |
 | Daksikan | Contributed to assigned development and integration tasks. |
 | Ray | Contributed to assigned frontend and interface development tasks. |
-| Yousef | Contributed to assigned interface development and design tasks. |
-
+| Yousef | Worked on the database setup, including profile and resume tables, resume storage, and access policies. |
 ### Priorities and Work Completed
 
 - Established the initial CareerConnect application structure.
@@ -116,8 +115,9 @@ This page summarizes the objectives, completed work, team responsibilities, and 
 
 #### Yousef
 
-- Contributed to assigned frontend development and interface design.
-- Supported dashboard and user interface improvements.
+- Worked on job search and the recruiter applicant list.
+- Developed the AI candidate comparison for recruiters.
+- Contributed to the dashboard and interface redesign.
 
 ### Priorities and Work Completed
 
@@ -163,6 +163,12 @@ This page summarizes the objectives, completed work, team responsibilities, and 
 - Improved profile visibility and application-status handling.
 - Strengthened access controls for profile information and uploaded documents.
 
+#### AI Candidate Comparison
+
+- Developed AI-assisted comparison of applicants against recruiter-defined job requirements.
+- Added requirement weighting and flagged low-confidence results for human review.
+
+#### Database, Security, and Integration
 #### Documentation and Project Coordination
 
 - Maintained sprint planning and GitHub Project Board tasks.
@@ -216,8 +222,9 @@ This page summarizes the objectives, completed work, team responsibilities, and 
 
 #### Yousef
 
-- Worked on AI-powered job recommendations and matching functionality.
-- Helped with feature integration and testing.
+- Developed the AI job recommendation pipeline, API, and recommendations page.
+- Added notification actions for job seekers and recruiters.
+- Documented the recommendation feature and performed acceptance testing.
 
 ### Priorities
 
@@ -252,7 +259,6 @@ This page summarizes the objectives, completed work, team responsibilities, and 
 - Implemented job matching inputs and recommendation database tables.
 - Worked on retrieving and filtering relevant job postings.
 - Developed AI ranking and job recommendation functionality.
-- Planned further AI improvements and resume feedback for Sprint 4.
 
 #### Authentication and Security
 
@@ -281,7 +287,7 @@ _Not yet documented._
 | Matthew | Not yet documented. |
 | Daksikan | Not yet documented. |
 | Ray | Not yet documented. |
-| Yousef | Not yet documented. |
+| Yousef | Added AI feature tests and validation documentation, fixed SonarCloud issues, and reviewed pull requests. |
 
 ## Project Tracking and Supporting Evidence
 
