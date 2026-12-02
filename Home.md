@@ -47,7 +47,6 @@ The wiki is being expanded with architecture, setup, development, testing, and c
 | [System Architecture](System-Architecture) | Technology stack, system components, database, and design decisions. |
 | [Setup and Running the Application](Setup-and-Running-the-Application) | Installation, configuration, and startup instructions. |
 | [Sprint Planning and Contributions](Sprint-Planning-and-Contributions) | Sprint objectives, progress, and individual contributions. |
-| [Sprint Planning](Sprint-Planning) | Existing sprint planning records. |
 | [Development Workflow and Code Review](Development-Workflow-and-Code-Review) | Branching, pull requests, reviews, and collaboration practices. |
 | [Testing, CI, and Quality Assurance](Testing,-CI,-and-Quality-Assurance) | Testing approach, automated checks, and code quality. |
 
